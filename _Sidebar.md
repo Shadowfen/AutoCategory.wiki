@@ -14,7 +14,7 @@
  [isequipping()](https://github.com/Shadowfen/AutoCategory/wiki/Rule-Function-Reference#is-equipping-item)
  [isinquickslot()](https://github.com/Shadowfen/AutoCategory/wiki/Rule-Function-Reference#is-assigned-in-quickslots)
  [isinbank()](https://github.com/Shadowfen/AutoCategory/wiki/Rule-Function-Reference#is-in-bank)
- [islearnable()]https://github.com/Shadowfen/AutoCategory/wiki/Rule-Function-Reference#is-learnable-1)
+ [islearnable()](https://github.com/Shadowfen/AutoCategory/wiki/Rule-Function-Reference#is-learnable-1)
  [isnew()](https://github.com/Shadowfen/AutoCategory/wiki/Rule-Function-Reference#is-new-item)
  [islocked()](https://github.com/Shadowfen/AutoCategory/wiki/Rule-Function-Reference#is-locked)
  [islockpick()](https://github.com/Shadowfen/AutoCategory/wiki/Rule-Function-Reference#is-lockpick)
