@@ -50,3 +50,6 @@ Looks like:
    Just click 'X' to reset and confirm. Everything is fine now.
 
 --------------------------------------------------------------
+
+
+_**Acknowledgement: Page is based on the older version by Rockingdice**_
