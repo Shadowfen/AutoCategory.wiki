@@ -1,4 +1,4 @@
-# Rule Index Page
+# Rule Function Page
 
 ## Item Type
 ```
@@ -959,3 +959,4 @@ traittype("intricate") or ismarkedis("Decon") or ismarked("deconstruction")
  or istracked("Sell/Decon") or (type("armor","weapon") and not isset()) 
  or (equiptype("head","shoulders") and not ismonsterset())
 ```
+_**Acknowledgement: Page is based on the older version by Rockingdice**_
