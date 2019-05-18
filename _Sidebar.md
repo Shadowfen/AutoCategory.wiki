@@ -9,17 +9,17 @@
  [filtertype()](https://github.com/Shadowfen/AutoCategory/wiki/Rule-Function-Reference#filter-type)<br>
  [getmaxtraits()](https://github.com/Shadowfen/AutoCategory/wiki/Rule-Function-Reference#get-max-traits)<br>
  [getquality()](https://github.com/Shadowfen/AutoCategory/wiki/Rule-Function-Reference#get-quality)<br>
- [iscrafted()](https://github.com/Shadowfen/AutoCategory/wiki/Rule-Function-Reference#is-crafted-item)<br>
  [isboptradeable()](https://github.com/Shadowfen/AutoCategory/wiki/Rule-Function-Reference#is-bop-and-tradeable-item)<br>
  [isbound()](https://github.com/Shadowfen/AutoCategory/wiki/Rule-Function-Reference#is-bound-item)<br>
+[iscrafted()](https://github.com/Shadowfen/AutoCategory/wiki/Rule-Function-Reference#is-crafted-item)<br>
  [isequipping()](https://github.com/Shadowfen/AutoCategory/wiki/Rule-Function-Reference#is-equipping-item)<br>
- [isinquickslot()](https://github.com/Shadowfen/AutoCategory/wiki/Rule-Function-Reference#is-assigned-in-quickslots)<br>
  [isinbank()](https://github.com/Shadowfen/AutoCategory/wiki/Rule-Function-Reference#is-in-bank)<br>
+[isinquickslot()](https://github.com/Shadowfen/AutoCategory/wiki/Rule-Function-Reference#is-assigned-in-quickslots)<br>
  [islearnable()](https://github.com/Shadowfen/AutoCategory/wiki/Rule-Function-Reference#is-learnable-1)<br>
- [isnew()](https://github.com/Shadowfen/AutoCategory/wiki/Rule-Function-Reference#is-new-item)<br>
  [islocked()](https://github.com/Shadowfen/AutoCategory/wiki/Rule-Function-Reference#is-locked)<br>
  [islockpick()](https://github.com/Shadowfen/AutoCategory/wiki/Rule-Function-Reference#is-lockpick)<br>
  [ismonsterset()](https://github.com/Shadowfen/AutoCategory/wiki/Rule-Function-Reference#is-monster-set)<br>
+ [isnew()](https://github.com/Shadowfen/AutoCategory/wiki/Rule-Function-Reference#is-new-item)<br>
  [isset()](https://github.com/Shadowfen/AutoCategory/wiki/Rule-Function-Reference#is-set)<br>
  [isstolen()](https://github.com/Shadowfen/AutoCategory/wiki/Rule-Function-Reference#is-stolen-item)<br>
  [itemlevel()](https://github.com/Shadowfen/AutoCategory/wiki/Rule-Function-Reference#item-level)<br>
@@ -36,8 +36,8 @@
  [weapontype()](https://github.com/Shadowfen/AutoCategory/wiki/Rule-Function-Reference#weapon-type)<br>
 
 ### Iakoni's Gear Changer
- [setindex()](https://github.com/Shadowfen/AutoCategory/wiki/Rule-Function-Reference#iakonis-gear-changer-set-slot-index)<br>
  [inset()](https://github.com/Shadowfen/AutoCategory/wiki/Rule-Function-Reference#iakonis-gear-changer-is-in-set-slot)<br>
+ [setindex()](https://github.com/Shadowfen/AutoCategory/wiki/Rule-Function-Reference#iakonis-gear-changer-set-slot-index)<br>
 
 ### FCO Item Saver
  [ismarked()](https://github.com/Shadowfen/AutoCategory/wiki/Rule-Function-Reference#fco-item-saver-ismarked)<br>
