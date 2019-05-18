@@ -1,4 +1,4 @@
-# Rule Functions
+## Rule Functions
 [armortype()](https://github.com/Shadowfen/AutoCategory/wiki/Rule-Function-Reference#armor-type)<br>
   [autoset()](https://github.com/Shadowfen/AutoCategory/wiki/Rule-Function-Reference#auto-set)<br>
   [boundtype()](https://github.com/Shadowfen/AutoCategory/wiki/Rule-Function-Reference#bound-type)<br>
