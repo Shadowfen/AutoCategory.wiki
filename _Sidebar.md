@@ -1,4 +1,4 @@
-  [armortype()](https://github.com/Shadowfen/AutoCategory/wiki/Rule-Function-Reference#armor-type)
+  [armortype()](https://github.com/Shadowfen/AutoCategory/wiki/Rule-Function-Reference#armor-type)<p>
   [autoset()](https://github.com/Shadowfen/AutoCategory/wiki/Rule-Function-Reference#auto-set)
   [boundtype()](https://github.com/Shadowfen/AutoCategory/wiki/Rule-Function-Reference#bound-type)
   [charcp()](https://github.com/Shadowfen/AutoCategory/wiki/Rule-Function-Reference#char-champion-points)
