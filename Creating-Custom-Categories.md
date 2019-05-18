@@ -4,6 +4,14 @@ When you create a new Category, the name that you give it will be the name that 
 
 The rule section is where the rule functions are used along with `and`s, `or`s, `not`s, and arithmetic comparisons in order to include/exclude items. For instance you might use the simple rule `ismonsterset()` to create a category that will have all of your monster helms and shoulders in it. A slightly more complex rule might be to group all of the armor and weapons that you have whose level is lower than yours: `type("armor","weapons") and ((itemlevel() < charlevel()) or (cp() < charcp()))`
 
+In order to assist you in creating rules that can work, AutoCategory now does some basic checking on the rule you enter or modify and will display a "Good", "Warning", or "Error" tag and some more information regarding what the warning or error is about. 
+
+* Error - Getting an Error means that the rule has no chance of even attempting to run. The explanatory text that goes with the error is the lua compiler trying to tell you what is wrong with the rule, because it cannot compile successfully as is.
+
+* Warning - Getting a Warning means that the checker found some terms in the rule that it could not recognize. This does NOT mean that the rule is bad - only that you need to make sure that you did not have any typos where rule function names or particular arguments are concerned. The reason why your rule might be perfectly fine even with a warning is because certain of the rule functions take as arguments things like set names or other strings that the rule checker is not smart enough to recognize. For instance, the rule `itemname("Ring of Mara")` will report three strings that it does not recognize: "Eyes", "of", "Mara". The rule will still work just fine (although it would be a boring category with only a single item in it ever). On the other hand it can alert you when you accidentally type pstype() instead of sptype().
+
+* Good - Getting a Good means that the rule compiles fine, and all of the strings are recognized by AutoCategory. The rule still might not do what you want, but you have a much better chance at getting something to work.
+
 
 ## Example 1 - **Match multiple conditions**
 
