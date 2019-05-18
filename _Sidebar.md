@@ -1,8 +1,13 @@
   [armortype()](https://github.com/Shadowfen/AutoCategory/wiki/Rule-Function-Reference#armor-type)
+
   [autoset()](https://github.com/Shadowfen/AutoCategory/wiki/Rule-Function-Reference#auto-set)
+
   [boundtype()](https://github.com/Shadowfen/AutoCategory/wiki/Rule-Function-Reference#bound-type)
+
   [charcp()](https://github.com/Shadowfen/AutoCategory/wiki/Rule-Function-Reference#char-champion-points)
+
  [charlevel()](https://github.com/Shadowfen/AutoCategory/wiki/Rule-Function-Reference#char-level)
+
  [cp()](https://github.com/Shadowfen/AutoCategory/wiki/Rule-Function-Reference#item-champion-points-level-cp-level)
  [equiptype()](https://github.com/Shadowfen/AutoCategory/wiki/Rule-Function-Reference#equip-type)
  [filtertype()](https://github.com/Shadowfen/AutoCategory/wiki/Rule-Function-Reference#filter-type)
