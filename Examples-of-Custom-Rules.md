@@ -1,4 +1,4 @@
-# Example 1 - **Match multiple conditions**
+## Example 1 - **Match multiple conditions**
 
 Items matched by:
 
@@ -8,9 +8,9 @@ Items matched by:
 Rule:
 
 ```
-set("Necropotency") and cp() == 160 and traitstring("divine", "infused")
+set("Necropotency") and cp() == 160 and traittype("divine", "infused")
 ```
-# Example 2 - **Use FCO Item Saver's api**
+## Example 2 - **Use FCO Item Saver's api**
 
 Items matched by:
 
@@ -20,7 +20,7 @@ Rule:
 ```
 ismarked("gear_1")
 ```
-# Example 3 - **Exclude Conditions (Using 'not')**
+## Example 3 - **Exclude Conditions (Using 'not')**
 
 Items matched by:
 
@@ -30,7 +30,7 @@ Items matched by:
 ```
 type("armor") and keepresearch() and not traittype("armor_infused", "armor_divines")
 ```
-# Example 4 - **Enhanced Deconstruct**
+## Example 4 - **Enhanced Deconstruct**
 
 This rule combines several different ways that an item can be included in this group, combining base ESO information with addon integrations for FCOItemSaver, ItemSaver, and SetTracker. Note that you do not have to have all (or even any of these addons installed) for this rule to work. 
 
