@@ -1,3 +1,10 @@
+In order to create a custom category (rule), you will use some of the Rule Functions that AutoCategory understands in order to specify which items you want to include or exclude from the category.
+
+When you create a new Category, the name that you give it will be the name that is used as a heading in your inventory above the items that belong to that category. You cannot have two categories with the same name.
+
+The rule section is where the rule functions are used along with `and`s, `or`s, `not`s, and arithmetic comparisons in order to include/exclude items. For instance you might use the simple rule `ismonsterset()` to create a category that will have all of your monster helms and shoulders in it. A slightly more complex rule might be to group all of the armor and weapons that you have whose level is lower than yours: `type("armor","weapons") and ((itemlevel() < charlevel()) or (cp() < charcp()))`
+
+
 ## Example 1 - **Match multiple conditions**
 
 Items matched by:
