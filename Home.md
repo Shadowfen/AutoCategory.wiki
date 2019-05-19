@@ -1,6 +1,6 @@
-Welcome to the AutoCategory wiki!
+**Depends on the following (separately installed) libraries: LibSFUtils, LibAddonMenu-2.0, and LibMediaProvider-1.0**
 
-**Depends on the following (separately installed) libraries: LibStub, LibAddonMenu**
+***
 
 ## Features
 * Pre-defined rules and settings for beginners, download and use with no more settings required. Just that easy!
