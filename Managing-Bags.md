@@ -1,11 +1,12 @@
 For those who want to take more control of your bag:
 
-1. Open Addon Setting
+1. Open Addon Settings Page
 
-   You will need to open this add-on setting in the game, if you want to customize your categories. You have two ways:
+   You will need to open the add-on settings page in the game, if you want to customize your categories. You have two ways:
 
-   * type `/ac` in chat then press 'enter'.
-   * press 'ESC', then select SETTINGS -> Addons -> Auto Category
+   * type `/ac` in chat then press 'enter', or
+   * press 'ESC', then select Settings -> Addons -> Auto Category
+
 Looks like:
 
 
