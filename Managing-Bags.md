@@ -40,7 +40,7 @@ Looks like:
 
 4. Customize a category
 
-   You can change a category's name, description, tag or even its rule to make better use of them. You can find more details about custom rules examples here.
+   You can change a category's name, description, tag or even its rule to make better use of them. You can find examples of custom rules on the [Creating Custom Categories](https://github.com/Shadowfen/AutoCategory/wiki/Creating-Custom-Categories) page.
 
 
 
