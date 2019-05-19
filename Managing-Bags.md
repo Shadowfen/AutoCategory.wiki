@@ -44,7 +44,7 @@ Looks like:
 
 
 
-   Click 'Learn Rules' or just go to the rules page to learn all of the available rules. You can request more if you want more conditions to filter items.
+   Click 'Learn Rules' or just go to the [Rule Functions Reference](https://github.com/Shadowfen/AutoCategory/wiki/Rule-Function-Reference) page to learn all of the available rules. You can request more if you want more conditions to filter items.
 
 5. Ooooops I screwed it up!
 
