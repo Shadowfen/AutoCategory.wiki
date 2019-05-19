@@ -2,6 +2,8 @@
 
 ***
 
+Take control of your Inventory.
+
 ## Features
 * Pre-defined rules and settings for beginners, download and use with no more settings required. Just that easy!
 * A nice header is added for each category. Get a clear view of your inventory.
@@ -10,6 +12,6 @@
 * Fully customizable rules based on LUA, for advanced users you can categorize items as the way you want.
 * **New** - Rule checking to assist you in writing rules that can work.
 * Wiki documentation for learning to create rules.
-* [For Developers] Supports creation of separate plugin addons to integrate between other Addons and AutoCategory. See the new embedded Plugins files (FCOIS, Iakoni, ItemSaver, etc) for examples of simple and complex plugin integration.
+* **New** - [For Developers] Supports creation of separate plugin addons to integrate between other Addons and AutoCategory. See the new embedded Plugins files (FCOIS, Iakoni, ItemSaver, etc) for examples of simple and complex plugin integration.
 * Believed to auto integrate with all interfaces. Keyboard is fully supported. Gamepad supports most of them, and Gamepad with BetterUI is supported.
 
