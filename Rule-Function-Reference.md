@@ -447,9 +447,19 @@ _Available Addon version: 2.0_
 isbound()
 ```
 
-Match item if the item is bound.
+Match item if the item is bound. (Includes character bound items too.)
 
 _Available Add-on Version:	1.03_
+
+
+## Is CharBound Item
+```
+ischarbound()
+```
+
+Match item if the item is bound to your character.
+
+_Available Add-on Version:	2.1_
 
 
 ## Is Stolen Item
