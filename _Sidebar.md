@@ -11,6 +11,7 @@
  [getquality()](https://github.com/Shadowfen/AutoCategory/wiki/Rule-Function-Reference#get-quality)<br>
  [isboptradeable()](https://github.com/Shadowfen/AutoCategory/wiki/Rule-Function-Reference#is-bop-and-tradeable-item)<br>
  [isbound()](https://github.com/Shadowfen/AutoCategory/wiki/Rule-Function-Reference#is-bound-item)<br>
+ [ischarbound()](https://github.com/Shadowfen/AutoCategory/wiki/Rule-Function-Reference#is-charbound-item)<br>
 [iscrafted()](https://github.com/Shadowfen/AutoCategory/wiki/Rule-Function-Reference#is-crafted-item)<br>
  [isequipping()](https://github.com/Shadowfen/AutoCategory/wiki/Rule-Function-Reference#is-equipping-item)<br>
  [isinbank()](https://github.com/Shadowfen/AutoCategory/wiki/Rule-Function-Reference#is-in-bank)<br>
