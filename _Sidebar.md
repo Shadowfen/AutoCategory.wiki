@@ -4,7 +4,7 @@
   [boundtype()](https://github.com/Shadowfen/AutoCategory/wiki/Rule-Function-Reference#bound-type)<br>
   [charcp()](https://github.com/Shadowfen/AutoCategory/wiki/Rule-Function-Reference#char-champion-points)<br>
  [charlevel()](https://github.com/Shadowfen/AutoCategory/wiki/Rule-Function-Reference#char-level)<br>
- [charname()](https://github.com/Shadowfen/AutoCategory/wiki/Rule-Function-Reference#charname)<br>
+ [charname()](https://github.com/Shadowfen/AutoCategory/wiki/Rule-Function-Reference#char-name)<br>
  [cp()](https://github.com/Shadowfen/AutoCategory/wiki/Rule-Function-Reference#item-champion-points-level-cp-level)<br>
  [equiptype()](https://github.com/Shadowfen/AutoCategory/wiki/Rule-Function-Reference#equip-type)<br>
  [filtertype()](https://github.com/Shadowfen/AutoCategory/wiki/Rule-Function-Reference#filter-type)<br>
