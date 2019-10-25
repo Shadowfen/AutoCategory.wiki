@@ -732,6 +732,16 @@ Pull current character CP. Can be used to compare item level to your character C
 
 _Available Add-on Version:	1.23_
 
+## Character Name
+```
+charname(arg1,...)
+```
+
+Check if the current character's name matches one of the arguments.
+Returns true if the character name contains any of the provided strings (case insensitive), e.g. `charname("Wednesday Addams", "Morticia Addams")` would return false for the character "Pugsley Addams".
+
+
+
 ## Item Name
 ```
 itemname(arg1,...)
