@@ -732,7 +732,7 @@ Pull current character CP. Can be used to compare item level to your character C
 
 _Available Add-on Version:	1.23_
 
-## Character Name
+## Char Name
 ```
 charname(arg1,...)
 ```
