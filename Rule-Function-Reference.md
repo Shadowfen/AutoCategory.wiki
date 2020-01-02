@@ -752,6 +752,17 @@ Returns true if the item name contains any of the provided strings (case insensi
 
 _Available Add-on Version:	1.34_
 
+## Item Style
+```
+itemstyle(arg1,...)
+```
+Match item if the style of the item matches one of the arguments. Arguments are motif names (complete with embedded spaces and punctuation where applicable).
+Returns true if the item style contains any of the provided strings (case insensitive), e.g. `itemstyle("Dark Brotherhood, "dro-m'athra")`
+
+
+_Available Add-on Version:	2.3.1_
+
+
 # Built-in Add-on Support:
 
 ## (Iakoni's Gear Changer) Set Slot Index
