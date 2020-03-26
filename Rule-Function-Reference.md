@@ -831,6 +831,14 @@ dynamic_8 | dynamic_18 | dynamic_28
 dynamic_9 | dynamic_19 | dynamic_29
 dynamic_10 | dynamic_20 | dynamic_30
 
+## (Item Saver) IsMarkedIS
+```
+ismarkedis("arg1", ...)
+```
+Match item if the item is marked as being a part of arg1, OR arg2, OR ...
+
+_Available Add-on Version:	1.27_
+
 
 ## (Alpha Gear) Alpha Gear Set Index
 ```
