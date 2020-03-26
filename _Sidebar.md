@@ -44,6 +44,9 @@
 ### FCO Item Saver
  [ismarked()](https://github.com/Shadowfen/AutoCategory/wiki/Rule-Function-Reference#fco-item-saver-ismarked)<br>
 
+### Item Saver
+ [ismarkedis()](https://github.com/Shadowfen/AutoCategory/wiki/Rule-Function-Reference#item-saver-ismarkedis)<br>
+
 ### AlphaGear
  [alphagear()](https://github.com/Shadowfen/AutoCategory/wiki/Rule-Function-Reference#alpha-gear-alpha-gear-set-index)<br>
 
