@@ -24,8 +24,8 @@
  [isnew()](https://github.com/Shadowfen/AutoCategory/wiki/Rule-Function-Reference#is-new-item)<br>
  [isset()](https://github.com/Shadowfen/AutoCategory/wiki/Rule-Function-Reference#is-set)<br>
  [isstolen()](https://github.com/Shadowfen/AutoCategory/wiki/Rule-Function-Reference#is-stolen-item)<br>
- [istreasure()](https://github.com/Shadowfen/AutoCategory/wiki/Rule-Function-Reference#is-treasure)<br>
-[itemlevel()](https://github.com/Shadowfen/AutoCategory/wiki/Rule-Function-Reference#item-level)<br>
+ [istreasure()](https://github.com/Shadowfen/AutoCategory/wiki/Rule-Function-Reference#istreasure)<br>
+ [itemlevel()](https://github.com/Shadowfen/AutoCategory/wiki/Rule-Function-Reference#item-level)<br>
  [itemname()](https://github.com/Shadowfen/AutoCategory/wiki/Rule-Function-Reference#item-name)<br>
  [keepresearch()](https://github.com/Shadowfen/AutoCategory/wiki/Rule-Function-Reference#keep-for-researching)<br>
  [quality()](https://github.com/Shadowfen/AutoCategory/wiki/Rule-Function-Reference#quality)<br>
