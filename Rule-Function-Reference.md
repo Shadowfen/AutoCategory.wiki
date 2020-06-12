@@ -472,6 +472,16 @@ Match item if the item is stolen.
 _Available Add-on Version:	1.03_
 
 
+## Is Treasure Item
+```
+istreasure()
+```
+
+Match item if the item has an item type of treasure, specialized item of treasure, or an item tag description of treasure.
+
+_Available Add-on Version:	2.6_
+
+
 ## Is BoP and Tradeable Item
 ```
 isboptradeable()
