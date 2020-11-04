@@ -13,6 +13,7 @@
  [isboptradeable()](https://github.com/Shadowfen/AutoCategory/wiki/Rule-Function-Reference#is-bop-and-tradeable-item)<br>
  [isbound()](https://github.com/Shadowfen/AutoCategory/wiki/Rule-Function-Reference#is-bound-item)<br>
  [ischarbound()](https://github.com/Shadowfen/AutoCategory/wiki/Rule-Function-Reference#is-charbound-item)<br>
+ [iscollected()](https://github.com/Shadowfen/AutoCategory/wiki/Rule-Function-Reference#is-collected-item)<br>
 [iscrafted()](https://github.com/Shadowfen/AutoCategory/wiki/Rule-Function-Reference#is-crafted-item)<br>
  [isequipping()](https://github.com/Shadowfen/AutoCategory/wiki/Rule-Function-Reference#is-equipping-item)<br>
  [isinbank()](https://github.com/Shadowfen/AutoCategory/wiki/Rule-Function-Reference#is-in-bank)<br>
@@ -22,6 +23,7 @@
  [islockpick()](https://github.com/Shadowfen/AutoCategory/wiki/Rule-Function-Reference#is-lockpick)<br>
  [ismonsterset()](https://github.com/Shadowfen/AutoCategory/wiki/Rule-Function-Reference#is-monster-set)<br>
  [isnew()](https://github.com/Shadowfen/AutoCategory/wiki/Rule-Function-Reference#is-new-item)<br>
+ [isnotcollected()](https://github.com/Shadowfen/AutoCategory/wiki/Rule-Function-Reference#is-not-collected-item)<br>
  [isset()](https://github.com/Shadowfen/AutoCategory/wiki/Rule-Function-Reference#is-set)<br>
  [isstolen()](https://github.com/Shadowfen/AutoCategory/wiki/Rule-Function-Reference#is-stolen-item)<br>
  [istreasure()](https://github.com/Shadowfen/AutoCategory/wiki/Rule-Function-Reference#is-treasure-item)<br>
