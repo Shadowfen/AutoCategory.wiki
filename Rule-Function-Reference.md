@@ -462,6 +462,28 @@ Match item if the item is bound to your character.
 _Available Add-on Version:	2.1_
 
 
+## Is Collected Set Item
+```
+iscollected()
+```
+
+Match item if it is set gear that you have already collected. 
+Returns true if the gear is set gear that is collected. 
+Returns false if the gear is not set get or it has not yet been collected.
+
+_Available Add-on Version:	2.11_
+
+## Is Not Collected Set Item
+```
+isnotcollected()
+```
+
+Match item if it is set gear that you have not yet collected. 
+Returns true if the gear is set gear that is not collected. 
+Returns false if the gear is not set get or it has already been collected.
+
+_Available Add-on Version:	2.11_
+
 ## Is Stolen Item
 ```
 isstolen()
