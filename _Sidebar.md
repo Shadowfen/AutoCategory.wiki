@@ -14,19 +14,24 @@
  [isbound()](https://github.com/Shadowfen/AutoCategory/wiki/Rule-Function-Reference#is-bound-item)<br>
  [ischarbound()](https://github.com/Shadowfen/AutoCategory/wiki/Rule-Function-Reference#is-charbound-item)<br>
  [iscollected()](https://github.com/Shadowfen/AutoCategory/wiki/Rule-Function-Reference#is-collected-set-item)<br>
-[iscrafted()](https://github.com/Shadowfen/AutoCategory/wiki/Rule-Function-Reference#is-crafted-item)<br>
+ [iscompaniononly()](https://github.com/Shadowfen/AutoCategory/wiki/Rule-Function-Reference#is-companion-item)<br>
+ [iscrafted()](https://github.com/Shadowfen/AutoCategory/wiki/Rule-Function-Reference#is-crafted-item)<br>
  [isequipping()](https://github.com/Shadowfen/AutoCategory/wiki/Rule-Function-Reference#is-equipping-item)<br>
+ [isinbackpack()](https://github.com/Shadowfen/AutoCategory/wiki/Rule-Function-Reference#is-in-backpack)<br>
  [isinbank()](https://github.com/Shadowfen/AutoCategory/wiki/Rule-Function-Reference#is-in-bank)<br>
-[isinquickslot()](https://github.com/Shadowfen/AutoCategory/wiki/Rule-Function-Reference#is-assigned-in-quickslots)<br>
+ [isinquickslot()](https://github.com/Shadowfen/AutoCategory/wiki/Rule-Function-Reference#is-assigned-in-quickslots)<br>
  [islearnable()](https://github.com/Shadowfen/AutoCategory/wiki/Rule-Function-Reference#is-learnable-1)<br>
  [islocked()](https://github.com/Shadowfen/AutoCategory/wiki/Rule-Function-Reference#is-locked)<br>
  [islockpick()](https://github.com/Shadowfen/AutoCategory/wiki/Rule-Function-Reference#is-lockpick)<br>
  [ismonsterset()](https://github.com/Shadowfen/AutoCategory/wiki/Rule-Function-Reference#is-monster-set)<br>
  [isnew()](https://github.com/Shadowfen/AutoCategory/wiki/Rule-Function-Reference#is-new-item)<br>
  [isnotcollected()](https://github.com/Shadowfen/AutoCategory/wiki/Rule-Function-Reference#is-not-collected-set-item)<br>
+ [isreconstructed()](https://github.com/Shadowfen/AutoCategory/wiki/Rule-Function-Reference#is-reconstructed)<br>
  [isset()](https://github.com/Shadowfen/AutoCategory/wiki/Rule-Function-Reference#is-set)<br>
  [isstolen()](https://github.com/Shadowfen/AutoCategory/wiki/Rule-Function-Reference#is-stolen-item)<br>
+ [istransmuted()](https://github.com/Shadowfen/AutoCategory/wiki/Rule-Function-Reference#is-transmuted)<br>
  [istreasure()](https://github.com/Shadowfen/AutoCategory/wiki/Rule-Function-Reference#is-treasure-item)<br>
+ [isunbound()](https://github.com/Shadowfen/AutoCategory/wiki/Rule-Function-Reference#is-unbound)<br>
  [itemlevel()](https://github.com/Shadowfen/AutoCategory/wiki/Rule-Function-Reference#item-level)<br>
  [itemname()](https://github.com/Shadowfen/AutoCategory/wiki/Rule-Function-Reference#item-name)<br>
  [keepresearch()](https://github.com/Shadowfen/AutoCategory/wiki/Rule-Function-Reference#keep-for-researching)<br>
