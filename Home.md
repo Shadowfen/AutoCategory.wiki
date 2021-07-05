@@ -13,5 +13,5 @@ Take control of your Inventory.
 * Rule checking to assist you in writing rules that can work.
 * Wiki documentation for learning to create rules.
 * [For Developers] Supports creation of separate plugin addons to integrate between other Addons and AutoCategory. See the new embedded Plugins files (FCOIS, Iakoni, ItemSaver, etc) for examples of simple and complex plugin integration.
-* Believed to auto integrate with all interfaces. Keyboard is fully supported. Gamepad supports most of them, and Gamepad with BetterUI is supported.
+* Believed to auto integrate with all interfaces. Keyboard is fully supported. Gamepad supports most of them.
 
