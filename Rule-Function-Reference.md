@@ -46,6 +46,7 @@ glyph - (matches armor, jewelry, or weapon)
 glyph_armor
 glyph_jewelry
 glyph_weapon
+group_repair
 ingredient
 
 jewelry_booster
@@ -97,7 +98,6 @@ Match item by item specialized type arg1, OR arg2, OR ...
 *Available Add-on Version:	1.03*
 
 **Available Values:**
-
 additive
 armor
 armor_booster
@@ -112,8 +112,11 @@ clothier_raw_material
 
 collectible_monster_trophy
 collectible_rare_fish
+collectible_style_page
 container
+container_currency
 container_event
+container_style_page
 costume
 crown_item
 crown_repair
@@ -210,6 +213,7 @@ siege_ballista
 siege_battle_standard
 siege_catapult
 siege_graveyard
+siege_lancer
 siege_monster
 siege_oil
 siege_ram
@@ -226,6 +230,7 @@ trash
 treasure
 
 trophy_collectible_fragment
+trophy_dungeon_buff_ingredient
 trophy_key
 trophy_key_fragment
 trophy_material_upgrader
@@ -291,6 +296,7 @@ blacksmithing
 buyback
 clothing
 collectible
+companion
 consumable
 crafting
 damaged
@@ -304,7 +310,6 @@ miscellaneous
 provisioning
 quest
 quickslot
-reuse
 style_materials
 trait_items
 weapons
@@ -345,6 +350,16 @@ armor_sturdy
 armor_training
 armor_well_fitted
 
+armor_aggressive
+armor_augmented
+armor_bolstered
+armor_focused
+armor_prolific
+armor_quickened
+armor_shattering
+armor_soothing
+armor_vigorous
+
 deprecated
 
 jewelry_arcane
@@ -359,6 +374,16 @@ jewelry_robust
 jewelry_swift
 jewelry_triune
 
+jewelry_aggressive
+jewelry_augmented
+jewelry_bolstered
+jewelry_focused
+jewelry_prolific
+jewelry_quickened
+jewelry_shattering
+jewelry_soothing
+jewelry_vigorous
+
 none
 
 weapon_charged
@@ -372,6 +397,16 @@ weapon_powered
 weapon_precise
 weapon_sharpened
 weapon_training
+
+weapon_aggressive
+weapon_augmented
+weapon_bolstered
+weapon_focused
+weapon_prolific
+weapon_quickened
+weapon_shattering
+weapon_soothing
+weapon_vigorous
 
 ## Armor Type
 ```
@@ -415,6 +450,14 @@ two_handed_axe
 two_handed_hammer
 two_handed_sword
 
+## Is Companion Item
+```
+iscompaniononly()
+```
+Match item if the item can only be used by companions.
+
+_Available Add-on Version:	2.19_
+
 ## Is New Item
 ```
 isnew()
@@ -423,6 +466,35 @@ isnew()
 Match item if the item is new.
 
 _Available Add-on Version:	1.03_
+
+
+## Is Reconstructed Item
+```
+isreconstructed()
+```
+
+Match item if the item was made by reconstruction.
+
+_Available Add-on Version:	2.16_
+
+## Is Transmuted Item
+```
+istransmuted()
+```
+
+Match item if the item has had its trait changed at a transmute station.
+
+_Available Add-on Version:	2.16_
+
+## Is Unbound Item
+```
+isunbound()
+```
+
+Match item if the item is not bound to the character or the account. (convenience function
+equivalent to ```not isbound()```)
+
+_Available Add-on Version:	2.16_
 
 
 ## Is Locked
