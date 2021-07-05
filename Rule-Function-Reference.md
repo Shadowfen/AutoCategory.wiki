@@ -459,7 +459,7 @@ Match item if the item can only be used by companions.
 
 _Available Add-on Version:	2.19_
 
-## Is New Item
+## Is Treasure
 ```
 istreasure()
 ```
@@ -758,9 +758,9 @@ _Available Add-on Version:	1.03_
 
 No Arguments
 
-## Is In Bacakpack
+## Is In Backpack
 ```
-isinbacakpack()
+isinbackpack()
 ```
 Match item if the item is in your backpack.
 
