@@ -66,5 +66,5 @@
 ### UnknownTracker
  [isunknown()](https://github.com/Shadowfen/AutoCategory/wiki/Rule-Function-Reference#unknown-tracker-is-unknown)<br>
  [isrecipeunknown()](https://github.com/Shadowfen/AutoCategory/wiki/Rule-Function-Reference#unknown-tracker-is-recipe-unknown)<br>
- [isfurnitureunknown()](https://github.com/Shadowfen/AutoCategory/wiki/Rule-Function-Reference#unknown-tracker-is-furniture-unknown)<br>
+ [isfurnishingunknown()](https://github.com/Shadowfen/AutoCategory/wiki/Rule-Function-Reference#unknown-tracker-is-furnishing-unknown)<br>
  [ismotifunknown()](https://github.com/Shadowfen/AutoCategory/wiki/Rule-Function-Reference#unknown-tracker-is-motif-unknown)<br>
