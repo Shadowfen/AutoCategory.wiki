@@ -24,6 +24,7 @@ clothier_material
 clothier_raw_material
 collectible
 container
+container_currency
 costume
 crown_item
 crown_repair
@@ -460,6 +461,15 @@ _Available Add-on Version:	2.19_
 
 ## Is New Item
 ```
+istreasure()
+```
+
+Check if the item is considered Treasure (i.e. random junk that you can sell for good money).
+
+_Available Add-on Version:	2.6_
+
+## Is New Item
+```
 isnew()
 ```
 
@@ -748,6 +758,14 @@ _Available Add-on Version:	1.03_
 
 No Arguments
 
+## Is In Bacakpack
+```
+isinbacakpack()
+```
+Match item if the item is in your backpack.
+
+_Available Add-on Version:	2.8_
+
 ## Is In Bank
 ```
 isinbank()
@@ -775,12 +793,14 @@ magic
 arcane
 artifact
 legendary
+mythic
 grey - (same as trash)
 white - (same as normal)
 green - (same as magic)
 blue - (same as arcane)
 purple - (same as artifact)
 gold - (same as legendary)
+orange - (same as mythic)
 
 ## Get Quality
 ```
@@ -988,6 +1008,63 @@ Match if the item belongs to a defined tracked set in the SetTracker addon.
 _Available Add-on Version:	1.32_
 
 Argument(s) is one (or more) names of SetTracker defined sets.
+
+## (Unknown Tracker) Is Unknown
+```
+isunknown()
+```
+
+Match if the item is known by your character according to the UnknownTracker addon.
+
+_Available Add-on Version:	2.4_
+
+## (Unknown Tracker) Is Unknown
+```
+isunknown(...)
+isunknown("me")
+```
+
+Match if the item is known by your character according to the UnknownTracker addon.
+
+Arguments can be zero or more strings to match knowledge of the recipe to the named characters (names are case sensitive). If you use isunknown() without any parameters, it will return true if the learnable item (recipe, etc) is unknown to ANY of your toons. If you use isunknown("me") with the special parameter "me" then it will return true if the learnable item is unknown to the toon that you are currently logged in on. Finally you can specify specific toon names as parameters so you can tell if the learnable item is unknown to your specific "crafter" toons. (Note that the options for Unknown Tracker to turn off displaying for specific types of items will also turn off AutoCategory's ability to detect them with this rule.)
+
+_Available Add-on Version:	2.4_
+
+## (Unknown Tracker) Is Recipe Unknown
+```
+isrecipeunknown(...)
+isrecipeunknown("me")
+```
+
+Match if the recipe is known by your character according to the UnknownTracker addon.
+
+Arguments can be zero or more strings to match knowledge of the recipe to the named characters (names are case sensitive). If you use isunknown() without any parameters, it will return true if the recipe is unknown to ANY of your toons. If you use isunknown("me") with the special parameter "me" then it will return true if the recipe is unknown to the toon that you are currently logged in on. Finally you can specify specific toon names as parameters so you can tell if the recipe is unknown to your specific "crafter" toons. (Note that the options for Unknown Tracker to turn off displaying for specific types of items will also turn off AutoCategory's ability to detect them with this rule.)
+
+_Available Add-on Version:	2.4_
+
+## (Unknown Tracker) Is Furnishing Unknown
+```
+isfurnishingunknown(...)
+isfurnishingunknown("me")
+```
+
+Match if the recipe is known by your character according to the UnknownTracker addon.
+
+Arguments can be zero or more strings to match knowledge of the furniture pattern to the named characters (names are case sensitive). If you use isunknown() without any parameters, it will return true if the furniture patternis unknown to ANY of your toons. If you use isunknown("me") with the special parameter "me" then it will return true if the furniture pattern is unknown to the toon that you are currently logged in on. Finally you can specify specific toon names as parameters so you can tell if the furniture pattern is unknown to your specific "crafter" toons. (Note that the options for Unknown Tracker to turn off displaying for specific types of items will also turn off AutoCategory's ability to detect them with this rule.)
+
+_Available Add-on Version:	2.4_
+
+## (Unknown Tracker) Is Motif Unknown
+```
+ismotifunknown(...)
+ismotifingunknown("me")
+```
+
+Match if the recipe is known by your character according to the UnknownTracker addon.
+
+Arguments can be zero or more strings to match knowledge of the motif to the named characters (names are case sensitive). If you use isunknown() without any parameters, it will return true if the motif is unknown to ANY of your toons. If you use isunknown("me") with the special parameter "me" then it will return true if the motif is unknown to the toon that you are currently logged in on. Finally you can specify specific toon names as parameters so you can tell if the motif is unknown to your specific "crafter" toons. (Note that the options for Unknown Tracker to turn off displaying for specific types of items will also turn off AutoCategory's ability to detect them with this rule.)
+
+_Available Add-on Version:	2.4_
 
 
 --------------------------------------------------------------
