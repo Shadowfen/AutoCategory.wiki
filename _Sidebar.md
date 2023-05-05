@@ -51,8 +51,8 @@
  [zone()](https://github.com/Shadowfen/AutoCategory/wiki/Rule-Function-Reference#zone)<br>
 
 ### LibCharacterKnowledge
- [ck_isunknown()](https://github.com/Shadowfen/AutoCategory/wiki/Rule-Function-Reference#character-knowledge-is-unknown)<br>
- [ck_isunknowncat()](https://github.com/Shadowfen/AutoCategory/wiki/Rule-Function-Reference#character-knowledge-is-unknown-cat)<br>
+ [ck_isunknown()](https://github.com/Shadowfen/AutoCategory/wiki/Rule-Function-Reference#LibCharacterKnowledge)<br>
+ [ck_isunknowncat()](https://github.com/Shadowfen/AutoCategory/wiki/Rule-Function-Reference#LibCharacterKnowledge)<br>
 
 ### Iakoni's Gear Changer
  [inset()](https://github.com/Shadowfen/AutoCategory/wiki/Rule-Function-Reference#iakonis-gear-changer-is-in-set-slot)<br>
