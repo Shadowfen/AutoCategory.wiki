@@ -22,6 +22,7 @@
  [isinbackpack()](https://github.com/Shadowfen/AutoCategory/wiki/Rule-Function-Reference#is-in-backpack)<br>
  [isinbank()](https://github.com/Shadowfen/AutoCategory/wiki/Rule-Function-Reference#is-in-bank)<br>
  [isinquickslot()](https://github.com/Shadowfen/AutoCategory/wiki/Rule-Function-Reference#is-assigned-in-quickslots)<br>
+ [isinzone()](https://github.com/Shadowfen/AutoCategory/wiki/Rule-Function-Reference#is-in-zone)<br>
  [islearnable()](https://github.com/Shadowfen/AutoCategory/wiki/Rule-Function-Reference#is-learnable-1)<br>
  [islocked()](https://github.com/Shadowfen/AutoCategory/wiki/Rule-Function-Reference#is-locked)<br>
  [islockpick()](https://github.com/Shadowfen/AutoCategory/wiki/Rule-Function-Reference#is-lockpick)<br>
@@ -47,6 +48,7 @@
  [traittype()](https://github.com/Shadowfen/AutoCategory/wiki/Rule-Function-Reference#trait-type)<br>
  [type()](https://github.com/Shadowfen/AutoCategory/wiki/Rule-Function-Reference#item-type)<br>
  [weapontype()](https://github.com/Shadowfen/AutoCategory/wiki/Rule-Function-Reference#weapon-type)<br>
+ [zone()](https://github.com/Shadowfen/AutoCategory/wiki/Rule-Function-Reference#zone)<br>
 
 ### LibCharacterKnowledge
  [ck_isunknown()](https://github.com/Shadowfen/AutoCategory/wiki/Rule-Function-Reference#ck-is-unknown)<br>
