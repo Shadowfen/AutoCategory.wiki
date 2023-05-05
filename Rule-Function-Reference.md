@@ -556,6 +556,14 @@ Match item if the item is bound to your character.
 
 _Available Add-on Version:	2.1_
 
+ 
+## Is Unknown Collectible
+```
+ isunknowncollectible()
+```
+This function matches style pages, runeboxes and collectible fragments the user hasn't collected yet. Previously this was only possible with Unknown Tracker integration. Code provided by jkhsjdhjs.
+
+_Available Add-on Version:	2.35_
 
 ## Is Collected Set Item
 ```
