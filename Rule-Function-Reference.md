@@ -1100,5 +1100,15 @@ Arguments can be zero or more strings to match knowledge of the motif to the nam
 _Available Add-on Version:	2.4_
 
 
+## (Unknown Tracker) Is Style Unknown
+```
+isstyleunknown(...)
+```
+
+Match if the style page is known by your character according to the UnknownTracker addon.
+
+Arguments can be zero or more strings to match knowledge of the stylepage to the named characters (names are case sensitive). 
+_Available Add-on Version:	2.33_
+
 --------------------------------------------------------------
 _**Acknowledgement: Page is based on the older version by Rockingdice**_
