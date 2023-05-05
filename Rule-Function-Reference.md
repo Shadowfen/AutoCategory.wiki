@@ -384,7 +384,6 @@ jewelry_quickened
 jewelry_shattering
 jewelry_soothing
 jewelry_vigorous
-
 none
 
 weapon_charged
@@ -458,6 +457,20 @@ iscompaniononly()
 Match item if the item can only be used by companions.
 
 _Available Add-on Version:	2.19_
+
+## Is Tag
+```
+istag()
+```
+
+This function will allow you to match against one or more of the "Treasure Types" listed in the tooltip window for the item. This can help you to write rules to look for specific item types you need to acquire for some of the crow quests in Clockwork City.
+For instance, some of the Treasure Types you might see are:
+Artwork, Cosmetics, Dolls, Drinkware, Fishing Supplies, Games, Grooming Items, Musical Instruments, Oddities, Ritual Objects, Statues, Tools, Trifles and Ornaments, Wall Décor
+(If your client runs a language other than English you will see language-appropriate versions of the above.)
+You can create a rule to look for items that are games or dolls with the rule "istag('dolls','games')".
+The tags that you specify must exactly match the name of the tag type (except that upper-case is ignored). "grooming" will not match "grooming Items" because the second word is missing. Also, "Wall Decor" will not match "Wall Décor" (which has a UTF-8 character instead of a plain 'e').
+If you do not specify any tags to look for (just "istag()"), then the function will revert back to the istreasure() function's behaviour.
+_Available Add-on Version:	3.2_
 
 ## Is Treasure
 ```
@@ -727,6 +740,18 @@ Get item's sell price.
 _Available Add-on Version:	1.11_
 
 No Arguments, can be used in expression
+
+## Armory Build
+```
+armorybuild()
+```
+This function that categorizes items based on the armory builds set up for the current character. It mimics the AlphaGear integration in behaviour, but instead of grouping items that belong to a AlphaGear set, it groups items that belong to an armory build.
+
+As an example, if you had an armory build called "Testing", the rule
+
+`armorybuild("Testing")`
+
+will group items that are used in this armory build in a category called "-Category name- (Testing)".
 
 ## Stack Size
 ```
