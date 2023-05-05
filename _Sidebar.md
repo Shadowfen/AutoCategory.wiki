@@ -49,8 +49,8 @@
  [weapontype()](https://github.com/Shadowfen/AutoCategory/wiki/Rule-Function-Reference#weapon-type)<br>
 
 ### LibCharacterKnowledge
- [ck_isunknown()](https://github.com/Shadowfen/AutoCategory/wiki/Rule-Function-Reference#CK Is Unknown)<br>
- [ck_isunknowncat()](https://github.com/Shadowfen/AutoCategory/wiki/Rule-Function-Reference#CK Is Unknown Cat)<br>
+ [ck_isunknown()](https://github.com/Shadowfen/AutoCategory/wiki/Rule-Function-Reference#ck-is-unknown)<br>
+ [ck_isunknowncat()](https://github.com/Shadowfen/AutoCategory/wiki/Rule-Function-Reference#ck-is-unknown-cat)<br>
 
 ### Iakoni's Gear Changer
  [inset()](https://github.com/Shadowfen/AutoCategory/wiki/Rule-Function-Reference#iakonis-gear-changer-is-in-set-slot)<br>
