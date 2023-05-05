@@ -749,6 +749,22 @@ _Available Add-on Version:	1.11_
 
 No Arguments, can be used in expression
 
+## IsInZone
+```
+ isinzone() 
+```
+This function returns true or false if the name of the item in question contains the name of the current zone. (Primarily useful for treasure maps and surveys!)
+
+_Available Add-on Version:	2.26_
+
+## Zone
+```
+zone()
+```
+This function returns the name of the current zone.
+
+_Available Add-on Version:	2.26_
+
 ## Armory Build
 ```
 armorybuild()
