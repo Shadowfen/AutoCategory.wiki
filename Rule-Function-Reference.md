@@ -1011,6 +1011,9 @@ Available Value:[1-16], will make more than one category if there are multiple a
 ```
 getpricettc()
 getpricettc("arg")
+ttc_getprice()
+ttc_getprice("arg")
+
 ```
 Get the price from TTC for testing. If no argument is presented, default is "suggested".
 
@@ -1026,6 +1029,7 @@ Available Values:
 ## (Master Merchant) Market Price
 ```
 getpricemm()
+mm_getprice()
 ```
 Get the price from MM for testing. If there's no price data, return 0.
 
