@@ -108,5 +108,21 @@ traittype("intricate") or ismarkedis("Decon") or ismarked("deconstruction")
 
 --------------------------------------------------------------
 
+### Example 5 - **Repair Kits**
+
+This rule is a bit tricky because of the way that the oldest standard repair kits were categorized in the game (and how lockpicks were also categorized).
+
+Standard repair kits and lockpicks were both categorized in the original game as type() "tool". So to look for both standard repair and crown repair kits, you would think that you could use:
+```
+type("tool","crown_repair")
+```
+but this will also include lockpicks (the other tool). So we modify the rule to specifically exclude lockpicks as below:
+
+```
+type("tool","crown_repair") and not islockpick()
+```
+
+
+--------------------------------------------------------------
 
 _**Acknowledgement: Page is based on the older version by Rockingdice**_
