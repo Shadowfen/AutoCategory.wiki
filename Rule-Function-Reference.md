@@ -1064,7 +1064,7 @@ _Available Add-on Version:	1.32_
 
 Argument(s) is one (or more) names of SetTracker defined sets.
 
-## (Character Knowledge) CK Is Unknown
+### (LibCharacterKnowledge) CK Is Unknown
 ```
 ck_isunknown()
 ```
@@ -1073,7 +1073,7 @@ Match if the item is known by your character according to the LibCharacterKnowle
 
 _Available Add-on Version:	3.3_
 
-## (Character Knowledge) CK Is Unknown Cat
+### (LibCharacterKnowledge) CK Is Unknown Cat
 ```
 ck_isunknowncat()
 ```
