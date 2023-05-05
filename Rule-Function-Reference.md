@@ -749,7 +749,7 @@ _Available Add-on Version:	1.11_
 
 No Arguments, can be used in expression
 
-## IsInZone
+## Is In Zone
 ```
  isinzone() 
 ```
