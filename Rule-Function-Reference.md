@@ -761,6 +761,8 @@ As an example, if you had an armory build called "Testing", the rule
 
 will group items that are used in this armory build in a category called "-Category name- (Testing)".
 
+_Available Add-on Version:	3.1_
+
 ## Stack Size
 ```
 stacksize()
