@@ -1,8 +1,9 @@
 ## Rule Functions
-[armortype()](https://github.com/Shadowfen/AutoCategory/wiki/Rule-Function-Reference#armor-type)<br>
-  [autoset()](https://github.com/Shadowfen/AutoCategory/wiki/Rule-Function-Reference#auto-set)<br>
-  [boundtype()](https://github.com/Shadowfen/AutoCategory/wiki/Rule-Function-Reference#bound-type)<br>
-  [charcp()](https://github.com/Shadowfen/AutoCategory/wiki/Rule-Function-Reference#char-champion-points)<br>
+ [armortype()](https://github.com/Shadowfen/AutoCategory/wiki/Rule-Function-Reference#armor-type)<br>
+ [armorybuild()](https://github.com/Shadowfen/AutoCategory/wiki/Rule-Function-Reference#armory-build)<br>
+ [autoset()](https://github.com/Shadowfen/AutoCategory/wiki/Rule-Function-Reference#auto-set)<br>
+ [boundtype()](https://github.com/Shadowfen/AutoCategory/wiki/Rule-Function-Reference#bound-type)<br>
+ [charcp()](https://github.com/Shadowfen/AutoCategory/wiki/Rule-Function-Reference#char-champion-points)<br>
  [charlevel()](https://github.com/Shadowfen/AutoCategory/wiki/Rule-Function-Reference#char-level)<br>
  [charname()](https://github.com/Shadowfen/AutoCategory/wiki/Rule-Function-Reference#char-name)<br>
  [cp()](https://github.com/Shadowfen/AutoCategory/wiki/Rule-Function-Reference#item-champion-points-level-cp-level)<br>
@@ -29,6 +30,7 @@
  [isreconstructed()](https://github.com/Shadowfen/AutoCategory/wiki/Rule-Function-Reference#is-reconstructed)<br>
  [isset()](https://github.com/Shadowfen/AutoCategory/wiki/Rule-Function-Reference#is-set)<br>
  [isstolen()](https://github.com/Shadowfen/AutoCategory/wiki/Rule-Function-Reference#is-stolen-item)<br>
+ [istag()](https://github.com/Shadowfen/AutoCategory/wiki/Rule-Function-Reference#is-tag)<br>
  [istransmuted()](https://github.com/Shadowfen/AutoCategory/wiki/Rule-Function-Reference#is-transmuted)<br>
  [istreasure()](https://github.com/Shadowfen/AutoCategory/wiki/Rule-Function-Reference#is-treasure-item)<br>
  [isunbound()](https://github.com/Shadowfen/AutoCategory/wiki/Rule-Function-Reference#is-unbound)<br>
@@ -45,6 +47,10 @@
  [type()](https://github.com/Shadowfen/AutoCategory/wiki/Rule-Function-Reference#item-type)<br>
  [weapontype()](https://github.com/Shadowfen/AutoCategory/wiki/Rule-Function-Reference#weapon-type)<br>
 
+### LibCharacterKnowledge
+ [ck_isunknown()]<br>
+ [ck_isunknowncat()]<br>
+
 ### Iakoni's Gear Changer
  [inset()](https://github.com/Shadowfen/AutoCategory/wiki/Rule-Function-Reference#iakonis-gear-changer-is-in-set-slot)<br>
  [setindex()](https://github.com/Shadowfen/AutoCategory/wiki/Rule-Function-Reference#iakonis-gear-changer-set-slot-index)<br>
@@ -59,10 +65,14 @@
  [alphagear()](https://github.com/Shadowfen/AutoCategory/wiki/Rule-Function-Reference#alpha-gear-alpha-gear-set-index)<br>
 
 ### Tamriel Trade Center
+ [getamountttc()](https://github.com/Shadowfen/AutoCategory/wiki/Rule-Function-Reference#tamriel-trade-centre-market-amount)<br>
+ [ttc_getamount()](https://github.com/Shadowfen/AutoCategory/wiki/Rule-Function-Reference#tamriel-trade-centre-market-amount)<br>
  [getpricettc()](https://github.com/Shadowfen/AutoCategory/wiki/Rule-Function-Reference#tamriel-trade-centre-market-price)<br>
+ [ttc_getprice()](https://github.com/Shadowfen/AutoCategory/wiki/Rule-Function-Reference#tamriel-trade-centre-market-price)<br>
 
 ### Master Merchant
  [getpricemm()](https://github.com/Shadowfen/AutoCategory/wiki/Rule-Function-Reference#master-merchant-market-price)<br>
+ [mm_getprice()](https://github.com/Shadowfen/AutoCategory/wiki/Rule-Function-Reference#master-merchant-market-price)<br>
 
 ### SetTracker
  [istracked()](https://github.com/Shadowfen/AutoCategory/wiki/Rule-Function-Reference#set-tracker-is-tracked)<br>
