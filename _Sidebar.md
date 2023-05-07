@@ -15,7 +15,6 @@
  [isboptradeable()](https://github.com/Shadowfen/AutoCategory/wiki/Rule-Function-Reference#is-bop-and-tradeable-item)<br>
  [isbound()](https://github.com/Shadowfen/AutoCategory/wiki/Rule-Function-Reference#is-bound-item)<br>
  [ischarbound()](https://github.com/Shadowfen/AutoCategory/wiki/Rule-Function-Reference#is-charbound-item)<br>
- [isunknowncollectible()](https://github.com/Shadowfen/AutoCategory/wiki/Rule-Function-Reference#is-unknown-collectible)<br>
  [iscollected()](https://github.com/Shadowfen/AutoCategory/wiki/Rule-Function-Reference#is-collected-set-item)<br>
  [iscompaniononly()](https://github.com/Shadowfen/AutoCategory/wiki/Rule-Function-Reference#is-companion-item)<br>
  [iscrafted()](https://github.com/Shadowfen/AutoCategory/wiki/Rule-Function-Reference#is-crafted-item)<br>
@@ -37,6 +36,7 @@
  [istransmuted()](https://github.com/Shadowfen/AutoCategory/wiki/Rule-Function-Reference#is-transmuted)<br>
  [istreasure()](https://github.com/Shadowfen/AutoCategory/wiki/Rule-Function-Reference#is-treasure-item)<br>
  [isunbound()](https://github.com/Shadowfen/AutoCategory/wiki/Rule-Function-Reference#is-unbound)<br>
+ [isunknowncollectible()](https://github.com/Shadowfen/AutoCategory/wiki/Rule-Function-Reference#is-unknown-collectible)<br>
  [itemlevel()](https://github.com/Shadowfen/AutoCategory/wiki/Rule-Function-Reference#item-level)<br>
  [itemname()](https://github.com/Shadowfen/AutoCategory/wiki/Rule-Function-Reference#item-name)<br>
  [keepresearch()](https://github.com/Shadowfen/AutoCategory/wiki/Rule-Function-Reference#keep-for-researching)<br>
