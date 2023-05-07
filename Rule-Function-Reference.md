@@ -637,7 +637,20 @@ isinquickslot()
 ```
 Match item if the item is assigned in quick slots.
 
-_Available Add-on Version:	1.03_
+_Available Add-on Version:	1.03 & fixed in 3.5_
+
+## Cannot Deconstruct
+```
+cannotdecon()
+```
+This function will return true or false depending on if the item can be deconstructed or not. 
+
+Examples of things that cannot be deconstructed are: 
+* jewelry acquired before the Summerset Chapter was released, 
+* companion gear, 
+* food, 
+* potions, etc. 
+Obviously, this is most useful for a rule that picks out items to be deconstructed.
 
 No Arguments
 
