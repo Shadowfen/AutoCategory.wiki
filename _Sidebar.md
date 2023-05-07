@@ -36,6 +36,7 @@
  [istransmuted()](https://github.com/Shadowfen/AutoCategory/wiki/Rule-Function-Reference#is-transmuted)<br>
  [istreasure()](https://github.com/Shadowfen/AutoCategory/wiki/Rule-Function-Reference#is-treasure-item)<br>
  [isunbound()](https://github.com/Shadowfen/AutoCategory/wiki/Rule-Function-Reference#is-unbound)<br>
+ [cannotdecon()](https://github.com/Shadowfen/AutoCategory/wiki/Rule-Function-Reference#cannot-deconstruct()<br>
  [itemlevel()](https://github.com/Shadowfen/AutoCategory/wiki/Rule-Function-Reference#item-level)<br>
  [itemname()](https://github.com/Shadowfen/AutoCategory/wiki/Rule-Function-Reference#item-name)<br>
  [keepresearch()](https://github.com/Shadowfen/AutoCategory/wiki/Rule-Function-Reference#keep-for-researching)<br>
