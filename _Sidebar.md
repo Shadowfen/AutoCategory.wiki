@@ -3,6 +3,7 @@
  [armorybuild()](https://github.com/Shadowfen/AutoCategory/wiki/Rule-Function-Reference#armory-build)<br>
  [autoset()](https://github.com/Shadowfen/AutoCategory/wiki/Rule-Function-Reference#auto-set)<br>
  [boundtype()](https://github.com/Shadowfen/AutoCategory/wiki/Rule-Function-Reference#bound-type)<br>
+ [cannotdecon()](https://github.com/Shadowfen/AutoCategory/wiki/Rule-Function-Reference#cannot-deconstruct()<br>
  [charcp()](https://github.com/Shadowfen/AutoCategory/wiki/Rule-Function-Reference#char-champion-points)<br>
  [charlevel()](https://github.com/Shadowfen/AutoCategory/wiki/Rule-Function-Reference#char-level)<br>
  [charname()](https://github.com/Shadowfen/AutoCategory/wiki/Rule-Function-Reference#char-name)<br>
@@ -36,7 +37,6 @@
  [istransmuted()](https://github.com/Shadowfen/AutoCategory/wiki/Rule-Function-Reference#is-transmuted)<br>
  [istreasure()](https://github.com/Shadowfen/AutoCategory/wiki/Rule-Function-Reference#is-treasure-item)<br>
  [isunbound()](https://github.com/Shadowfen/AutoCategory/wiki/Rule-Function-Reference#is-unbound)<br>
- [cannotdecon()](https://github.com/Shadowfen/AutoCategory/wiki/Rule-Function-Reference#cannot-deconstruct()<br>
  [itemlevel()](https://github.com/Shadowfen/AutoCategory/wiki/Rule-Function-Reference#item-level)<br>
  [itemname()](https://github.com/Shadowfen/AutoCategory/wiki/Rule-Function-Reference#item-name)<br>
  [keepresearch()](https://github.com/Shadowfen/AutoCategory/wiki/Rule-Function-Reference#keep-for-researching)<br>
