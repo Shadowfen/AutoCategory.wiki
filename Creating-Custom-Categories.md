@@ -69,7 +69,7 @@ Items matched by:
 Rule:
 
 ```
-ismarked("gear_1")
+fco_ismarked("gear_1")
 ```
 ### Example 3 - **Exclude Conditions (Using 'not')**
 
@@ -90,7 +90,7 @@ If for instance you do not have SetTracker installed, then the `istracked()` fun
 Items matched by:
 * Item `traittype` is intricate, or
 * Item is marked for deconstruction by **ItemSaver** (using `ismarkedis()`), or
-* Item is marked for deconstruction by **FCOIS** (using `ismarked()`), or
+* Item is marked for deconstruction by **FCOIS** (using `fco_ismarked()`), or
 * Item is tracked by **SetTracker** (using `istracked()`) for "Sell/Decon", or
 * Item matches both:
   * Item is either of type armor or weapon, and
@@ -100,7 +100,7 @@ Items matched by:
   * Item does not belong to a monster set
 
 ```
-traittype("intricate") or ismarkedis("Decon") or ismarked("deconstruction")
+traittype("intricate") or ismarkedis("Decon") or fco_ismarked("deconstruction")
  or istracked("Sell/Decon") or (type("armor","weapon") and not isset()) 
  or (equiptype("head","shoulders") and not ismonsterset())
 ```
@@ -121,6 +121,12 @@ but this will also include lockpicks (the other tool). So we modify the rule to 
 ```
 type("tool","crown_repair") and not islockpick()
 ```
+Finally, we decide we also want to include the Impressario Group Repair Kits so we use the "AC: Get itemid" context menu option on the one that we happen to have in our inventory to discover that the item id is 157516. Now we can modify the rule to specifically include the Group Repair Kits as below:
+
+```
+type("tool","crown_repair") and not islockpick() or isitemid(157516)
+```
+
 
 
 --------------------------------------------------------------
