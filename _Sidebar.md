@@ -60,7 +60,7 @@
  [setindex()](https://github.com/Shadowfen/AutoCategory/wiki/Rule-Function-Reference#iakonis-gear-changer-set-slot-index)<br>
 
 ### FCO Item Saver
- [ismarked()](https://github.com/Shadowfen/AutoCategory/wiki/Rule-Function-Reference#fco-item-saver-ismarked)<br>
+ [fco_ismarked()](https://github.com/Shadowfen/AutoCategory/wiki/Rule-Function-Reference#fco-item-saver-ismarked)<br>
 
 ### Item Saver
  [ismarkedis()](https://github.com/Shadowfen/AutoCategory/wiki/Rule-Function-Reference#item-saver-ismarkedis)<br>
