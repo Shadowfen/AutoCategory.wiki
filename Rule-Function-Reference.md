@@ -983,9 +983,17 @@ Match item if the item is included in any set slot.
 _Available Add-on Version:	1.03_
 
 
+## (FCO Item Saver) IsGear
+```
+fco_isgear()
+```
+Match if the item is marked as gear by FCO ItemSaver
+
+_Available Add-on Version:	1.09_
+
 ## (FCO Item Saver) IsMarked
 ```
-ismarked("arg1", ...)
+fco_ismarked("arg1", ...)
 ```
 Match item if the item is marked as arg1, OR arg2, OR ...
 
@@ -1018,6 +1026,16 @@ dynamic_7 | dynamic_17 | dynamic_27
 dynamic_8 | dynamic_18 | dynamic_28
 dynamic_9 | dynamic_19 | dynamic_29
 dynamic_10 | dynamic_20 | dynamic_30
+
+## (FCO Item Saver) IsProtected
+```
+fco_isprotected()
+```
+Match item if the item is locked by FCO ItemSaver
+
+_Available Add-on Version:	1.09_
+
+
 
 ## (Item Saver) IsMarkedIS
 ```
