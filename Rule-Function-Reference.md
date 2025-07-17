@@ -47,6 +47,7 @@ glyph - (matches armor, jewelry, or weapon)
 glyph_armor
 glyph_jewelry
 glyph_weapon
+grimoire
 group_repair
 ingredient
 
@@ -72,6 +73,8 @@ reagent
 recall_stone
 recipe
 
+scribing
+scribing_ink
 siege
 soul_gem
 spellcrafting_tablet
