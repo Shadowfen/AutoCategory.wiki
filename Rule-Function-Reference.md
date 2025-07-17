@@ -213,6 +213,11 @@ recipe_provisioning_standard_drink
 recipe_provisioning_standard_food
 recipe_woodworking_blueprint_furnishing
 
+scribing_ink
+script
+script_focus
+script_signature
+script_affix
 siege_ballista
 siege_battle_standard
 siege_catapult
